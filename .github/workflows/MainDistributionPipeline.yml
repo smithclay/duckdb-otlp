@@ -100,7 +100,7 @@ jobs:
           path: docker-bin/amd64
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.1
 
       - name: Run daemon configuration and transport tests
         run: |
